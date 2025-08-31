@@ -1,0 +1,25 @@
+pipeline {
+    agent any
+    stages {
+      stages("Pull Code"){
+           steps {
+                  echo "Pulling code from Github..."
+              }
+            }
+      stages("Build") {
+           steps {
+                  echo "Building Package from Code..."
+                  }
+            }
+      stage("Test"){
+            steps  {
+                    echo "Testing Packages..."
+                }
+              }
+       stage("Deploy") {
+             steps {
+                    echo "Deploying Application..."
+                }
+            }
+          }
+       }
