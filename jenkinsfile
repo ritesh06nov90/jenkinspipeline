@@ -3,7 +3,7 @@ pipeline {
     stages {
       stages("Pull Code"){
            steps {
-                  echo "Pulling code from Github..."
+                  echo "Pulling code from Github Repo..."
               }
             }
       stages("Build") {
